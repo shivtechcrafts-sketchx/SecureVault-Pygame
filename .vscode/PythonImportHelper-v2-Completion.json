@@ -1,0 +1,1182 @@
+[
+    {
+        "label": "load_users",
+        "importPath": "core.storage",
+        "description": "core.storage",
+        "isExtraImport": true,
+        "detail": "core.storage",
+        "documentation": {}
+    },
+    {
+        "label": "save_users",
+        "importPath": "core.storage",
+        "description": "core.storage",
+        "isExtraImport": true,
+        "detail": "core.storage",
+        "documentation": {}
+    },
+    {
+        "label": "load_vault",
+        "importPath": "core.storage",
+        "description": "core.storage",
+        "isExtraImport": true,
+        "detail": "core.storage",
+        "documentation": {}
+    },
+    {
+        "label": "save_vault",
+        "importPath": "core.storage",
+        "description": "core.storage",
+        "isExtraImport": true,
+        "detail": "core.storage",
+        "documentation": {}
+    },
+    {
+        "label": "pygame",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pygame",
+        "description": "pygame",
+        "detail": "pygame",
+        "documentation": {}
+    },
+    {
+        "label": "os",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "os",
+        "description": "os",
+        "detail": "os",
+        "documentation": {}
+    },
+    {
+        "label": "random",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "random",
+        "description": "random",
+        "detail": "random",
+        "documentation": {}
+    },
+    {
+        "label": "json",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "json",
+        "description": "json",
+        "detail": "json",
+        "documentation": {}
+    },
+    {
+        "label": "datetime",
+        "importPath": "datetime",
+        "description": "datetime",
+        "isExtraImport": true,
+        "detail": "datetime",
+        "documentation": {}
+    },
+    {
+        "label": "LOGIN",
+        "importPath": "screens.states",
+        "description": "screens.states",
+        "isExtraImport": true,
+        "detail": "screens.states",
+        "documentation": {}
+    },
+    {
+        "label": "REGISTER",
+        "importPath": "screens.states",
+        "description": "screens.states",
+        "isExtraImport": true,
+        "detail": "screens.states",
+        "documentation": {}
+    },
+    {
+        "label": "DASHBOARD",
+        "importPath": "screens.states",
+        "description": "screens.states",
+        "isExtraImport": true,
+        "detail": "screens.states",
+        "documentation": {}
+    },
+    {
+        "label": "VAULT",
+        "importPath": "screens.states",
+        "description": "screens.states",
+        "isExtraImport": true,
+        "detail": "screens.states",
+        "documentation": {}
+    },
+    {
+        "label": "LOGIN",
+        "importPath": "screens.states",
+        "description": "screens.states",
+        "isExtraImport": true,
+        "detail": "screens.states",
+        "documentation": {}
+    },
+    {
+        "label": "VAULT",
+        "importPath": "screens.states",
+        "description": "screens.states",
+        "isExtraImport": true,
+        "detail": "screens.states",
+        "documentation": {}
+    },
+    {
+        "label": "REGISTER",
+        "importPath": "screens.states",
+        "description": "screens.states",
+        "isExtraImport": true,
+        "detail": "screens.states",
+        "documentation": {}
+    },
+    {
+        "label": "DASHBOARD",
+        "importPath": "screens.states",
+        "description": "screens.states",
+        "isExtraImport": true,
+        "detail": "screens.states",
+        "documentation": {}
+    },
+    {
+        "label": "LOGIN",
+        "importPath": "screens.states",
+        "description": "screens.states",
+        "isExtraImport": true,
+        "detail": "screens.states",
+        "documentation": {}
+    },
+    {
+        "label": "DASHBOARD",
+        "importPath": "screens.states",
+        "description": "screens.states",
+        "isExtraImport": true,
+        "detail": "screens.states",
+        "documentation": {}
+    },
+    {
+        "label": "LoginScreen",
+        "importPath": "ui.login_screen",
+        "description": "ui.login_screen",
+        "isExtraImport": true,
+        "detail": "ui.login_screen",
+        "documentation": {}
+    },
+    {
+        "label": "RegisterScreen",
+        "importPath": "ui.register_screen",
+        "description": "ui.register_screen",
+        "isExtraImport": true,
+        "detail": "ui.register_screen",
+        "documentation": {}
+    },
+    {
+        "label": "DashboardScreen",
+        "importPath": "ui.dashboard_screen",
+        "description": "ui.dashboard_screen",
+        "isExtraImport": true,
+        "detail": "ui.dashboard_screen",
+        "documentation": {}
+    },
+    {
+        "label": "VaultScreen",
+        "importPath": "ui.vault_screen",
+        "description": "ui.vault_screen",
+        "isExtraImport": true,
+        "detail": "ui.vault_screen",
+        "documentation": {}
+    },
+    {
+        "label": "FONT",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "WHITE",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "GRAY",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "WIDTH",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "HEIGHT",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "FONT",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "TITLE_FONT",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "WHITE",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "load_image",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "WIDTH",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "HEIGHT",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "FONT",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "TITLE_FONT",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "WHITE",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "RED",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "GREEN",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "load_image",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "WIDTH",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "HEIGHT",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "FONT",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "TITLE_FONT",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "WHITE",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "RED",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "GREEN",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "load_image",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "WIDTH",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "HEIGHT",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "FONT",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "SMALL_FONT",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "TITLE_FONT",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "WHITE",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "RED",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "GREEN",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "CYAN",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "load_image",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "WIDTH",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "HEIGHT",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "FPS",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "TITLE",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "load_image",
+        "importPath": "core.config",
+        "description": "core.config",
+        "isExtraImport": true,
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "ParticleSystem",
+        "importPath": "core.particles",
+        "description": "core.particles",
+        "isExtraImport": true,
+        "detail": "core.particles",
+        "documentation": {}
+    },
+    {
+        "label": "ParticleSystem",
+        "importPath": "core.particles",
+        "description": "core.particles",
+        "isExtraImport": true,
+        "detail": "core.particles",
+        "documentation": {}
+    },
+    {
+        "label": "ParticleSystem",
+        "importPath": "core.particles",
+        "description": "core.particles",
+        "isExtraImport": true,
+        "detail": "core.particles",
+        "documentation": {}
+    },
+    {
+        "label": "ParticleSystem",
+        "importPath": "core.particles",
+        "description": "core.particles",
+        "isExtraImport": true,
+        "detail": "core.particles",
+        "documentation": {}
+    },
+    {
+        "label": "Button",
+        "importPath": "ui.components",
+        "description": "ui.components",
+        "isExtraImport": true,
+        "detail": "ui.components",
+        "documentation": {}
+    },
+    {
+        "label": "InputBox",
+        "importPath": "ui.components",
+        "description": "ui.components",
+        "isExtraImport": true,
+        "detail": "ui.components",
+        "documentation": {}
+    },
+    {
+        "label": "Button",
+        "importPath": "ui.components",
+        "description": "ui.components",
+        "isExtraImport": true,
+        "detail": "ui.components",
+        "documentation": {}
+    },
+    {
+        "label": "draw_label",
+        "importPath": "ui.components",
+        "description": "ui.components",
+        "isExtraImport": true,
+        "detail": "ui.components",
+        "documentation": {}
+    },
+    {
+        "label": "InputBox",
+        "importPath": "ui.components",
+        "description": "ui.components",
+        "isExtraImport": true,
+        "detail": "ui.components",
+        "documentation": {}
+    },
+    {
+        "label": "Button",
+        "importPath": "ui.components",
+        "description": "ui.components",
+        "isExtraImport": true,
+        "detail": "ui.components",
+        "documentation": {}
+    },
+    {
+        "label": "draw_label",
+        "importPath": "ui.components",
+        "description": "ui.components",
+        "isExtraImport": true,
+        "detail": "ui.components",
+        "documentation": {}
+    },
+    {
+        "label": "InputBox",
+        "importPath": "ui.components",
+        "description": "ui.components",
+        "isExtraImport": true,
+        "detail": "ui.components",
+        "documentation": {}
+    },
+    {
+        "label": "Button",
+        "importPath": "ui.components",
+        "description": "ui.components",
+        "isExtraImport": true,
+        "detail": "ui.components",
+        "documentation": {}
+    },
+    {
+        "label": "login_user",
+        "importPath": "core.auth",
+        "description": "core.auth",
+        "isExtraImport": true,
+        "detail": "core.auth",
+        "documentation": {}
+    },
+    {
+        "label": "register_user",
+        "importPath": "core.auth",
+        "description": "core.auth",
+        "isExtraImport": true,
+        "detail": "core.auth",
+        "documentation": {}
+    },
+    {
+        "label": "now_str",
+        "importPath": "core.utils",
+        "description": "core.utils",
+        "isExtraImport": true,
+        "detail": "core.utils",
+        "documentation": {}
+    },
+    {
+        "label": "Image",
+        "importPath": "PIL",
+        "description": "PIL",
+        "isExtraImport": true,
+        "detail": "PIL",
+        "documentation": {}
+    },
+    {
+        "label": "ImageDraw",
+        "importPath": "PIL",
+        "description": "PIL",
+        "isExtraImport": true,
+        "detail": "PIL",
+        "documentation": {}
+    },
+    {
+        "label": "ImageFont",
+        "importPath": "PIL",
+        "description": "PIL",
+        "isExtraImport": true,
+        "detail": "PIL",
+        "documentation": {}
+    },
+    {
+        "label": "ImageFilter",
+        "importPath": "PIL",
+        "description": "PIL",
+        "isExtraImport": true,
+        "detail": "PIL",
+        "documentation": {}
+    },
+    {
+        "label": "ScreenManager",
+        "importPath": "screens.screen_manager",
+        "description": "screens.screen_manager",
+        "isExtraImport": true,
+        "detail": "screens.screen_manager",
+        "documentation": {}
+    },
+    {
+        "label": "register_user",
+        "kind": 2,
+        "importPath": "core.auth",
+        "description": "core.auth",
+        "peekOfCode": "def register_user(username, password):\n    users = load_users()\n    if not username or not password:\n        return False, \"Fields cannot be empty\"\n    if username in users:\n        return False, \"User already exists\"\n    users[username] = {\n        \"password\": password,\n        \"locked\": False,\n        \"attempts_left\": MAX_ATTEMPTS",
+        "detail": "core.auth",
+        "documentation": {}
+    },
+    {
+        "label": "login_user",
+        "kind": 2,
+        "importPath": "core.auth",
+        "description": "core.auth",
+        "peekOfCode": "def login_user(username, password):\n    users = load_users()\n    if username not in users:\n        return False, \"User not found\"\n    user = users[username]\n    if user[\"locked\"]:\n        return False, \"Account Locked\"\n    if user[\"password\"] == password:\n        user[\"attempts_left\"] = MAX_ATTEMPTS\n        save_users(users)",
+        "detail": "core.auth",
+        "documentation": {}
+    },
+    {
+        "label": "MAX_ATTEMPTS",
+        "kind": 5,
+        "importPath": "core.auth",
+        "description": "core.auth",
+        "peekOfCode": "MAX_ATTEMPTS = 3\ndef register_user(username, password):\n    users = load_users()\n    if not username or not password:\n        return False, \"Fields cannot be empty\"\n    if username in users:\n        return False, \"User already exists\"\n    users[username] = {\n        \"password\": password,\n        \"locked\": False,",
+        "detail": "core.auth",
+        "documentation": {}
+    },
+    {
+        "label": "load_image",
+        "kind": 2,
+        "importPath": "core.config",
+        "description": "core.config",
+        "peekOfCode": "def load_image(path, alpha=True):\n    if os.path.exists(path):\n        img = pygame.image.load(path)\n        return img.convert_alpha() if alpha else img.convert()\n    return None",
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "FPS",
+        "kind": 5,
+        "importPath": "core.config",
+        "description": "core.config",
+        "peekOfCode": "FPS = 60\nTITLE = \"SecureVault Pygame\"\n# Colors\nWHITE = (255, 255, 255)\nBLACK = (15, 15, 20)\nGRAY = (180, 180, 180)\nLIGHT_GRAY = (220, 220, 220)\nDARK = (35, 40, 55)\nBLUE = (0, 120, 255)\nLIGHT_BLUE = (0, 170, 255)",
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "TITLE",
+        "kind": 5,
+        "importPath": "core.config",
+        "description": "core.config",
+        "peekOfCode": "TITLE = \"SecureVault Pygame\"\n# Colors\nWHITE = (255, 255, 255)\nBLACK = (15, 15, 20)\nGRAY = (180, 180, 180)\nLIGHT_GRAY = (220, 220, 220)\nDARK = (35, 40, 55)\nBLUE = (0, 120, 255)\nLIGHT_BLUE = (0, 170, 255)\nGREEN = (0, 220, 120)",
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "WHITE",
+        "kind": 5,
+        "importPath": "core.config",
+        "description": "core.config",
+        "peekOfCode": "WHITE = (255, 255, 255)\nBLACK = (15, 15, 20)\nGRAY = (180, 180, 180)\nLIGHT_GRAY = (220, 220, 220)\nDARK = (35, 40, 55)\nBLUE = (0, 120, 255)\nLIGHT_BLUE = (0, 170, 255)\nGREEN = (0, 220, 120)\nRED = (220, 60, 60)\nCYAN = (0, 220, 255)",
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "BLACK",
+        "kind": 5,
+        "importPath": "core.config",
+        "description": "core.config",
+        "peekOfCode": "BLACK = (15, 15, 20)\nGRAY = (180, 180, 180)\nLIGHT_GRAY = (220, 220, 220)\nDARK = (35, 40, 55)\nBLUE = (0, 120, 255)\nLIGHT_BLUE = (0, 170, 255)\nGREEN = (0, 220, 120)\nRED = (220, 60, 60)\nCYAN = (0, 220, 255)\npygame.font.init()",
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "GRAY",
+        "kind": 5,
+        "importPath": "core.config",
+        "description": "core.config",
+        "peekOfCode": "GRAY = (180, 180, 180)\nLIGHT_GRAY = (220, 220, 220)\nDARK = (35, 40, 55)\nBLUE = (0, 120, 255)\nLIGHT_BLUE = (0, 170, 255)\nGREEN = (0, 220, 120)\nRED = (220, 60, 60)\nCYAN = (0, 220, 255)\npygame.font.init()\nFONT = pygame.font.Font(None, 32)",
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "LIGHT_GRAY",
+        "kind": 5,
+        "importPath": "core.config",
+        "description": "core.config",
+        "peekOfCode": "LIGHT_GRAY = (220, 220, 220)\nDARK = (35, 40, 55)\nBLUE = (0, 120, 255)\nLIGHT_BLUE = (0, 170, 255)\nGREEN = (0, 220, 120)\nRED = (220, 60, 60)\nCYAN = (0, 220, 255)\npygame.font.init()\nFONT = pygame.font.Font(None, 32)\nSMALL_FONT = pygame.font.Font(None, 24)",
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "DARK",
+        "kind": 5,
+        "importPath": "core.config",
+        "description": "core.config",
+        "peekOfCode": "DARK = (35, 40, 55)\nBLUE = (0, 120, 255)\nLIGHT_BLUE = (0, 170, 255)\nGREEN = (0, 220, 120)\nRED = (220, 60, 60)\nCYAN = (0, 220, 255)\npygame.font.init()\nFONT = pygame.font.Font(None, 32)\nSMALL_FONT = pygame.font.Font(None, 24)\nTITLE_FONT = pygame.font.Font(None, 54)",
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "BLUE",
+        "kind": 5,
+        "importPath": "core.config",
+        "description": "core.config",
+        "peekOfCode": "BLUE = (0, 120, 255)\nLIGHT_BLUE = (0, 170, 255)\nGREEN = (0, 220, 120)\nRED = (220, 60, 60)\nCYAN = (0, 220, 255)\npygame.font.init()\nFONT = pygame.font.Font(None, 32)\nSMALL_FONT = pygame.font.Font(None, 24)\nTITLE_FONT = pygame.font.Font(None, 54)\nBIG_FONT = pygame.font.Font(None, 42)",
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "LIGHT_BLUE",
+        "kind": 5,
+        "importPath": "core.config",
+        "description": "core.config",
+        "peekOfCode": "LIGHT_BLUE = (0, 170, 255)\nGREEN = (0, 220, 120)\nRED = (220, 60, 60)\nCYAN = (0, 220, 255)\npygame.font.init()\nFONT = pygame.font.Font(None, 32)\nSMALL_FONT = pygame.font.Font(None, 24)\nTITLE_FONT = pygame.font.Font(None, 54)\nBIG_FONT = pygame.font.Font(None, 42)\ndef load_image(path, alpha=True):",
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "GREEN",
+        "kind": 5,
+        "importPath": "core.config",
+        "description": "core.config",
+        "peekOfCode": "GREEN = (0, 220, 120)\nRED = (220, 60, 60)\nCYAN = (0, 220, 255)\npygame.font.init()\nFONT = pygame.font.Font(None, 32)\nSMALL_FONT = pygame.font.Font(None, 24)\nTITLE_FONT = pygame.font.Font(None, 54)\nBIG_FONT = pygame.font.Font(None, 42)\ndef load_image(path, alpha=True):\n    if os.path.exists(path):",
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "RED",
+        "kind": 5,
+        "importPath": "core.config",
+        "description": "core.config",
+        "peekOfCode": "RED = (220, 60, 60)\nCYAN = (0, 220, 255)\npygame.font.init()\nFONT = pygame.font.Font(None, 32)\nSMALL_FONT = pygame.font.Font(None, 24)\nTITLE_FONT = pygame.font.Font(None, 54)\nBIG_FONT = pygame.font.Font(None, 42)\ndef load_image(path, alpha=True):\n    if os.path.exists(path):\n        img = pygame.image.load(path)",
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "CYAN",
+        "kind": 5,
+        "importPath": "core.config",
+        "description": "core.config",
+        "peekOfCode": "CYAN = (0, 220, 255)\npygame.font.init()\nFONT = pygame.font.Font(None, 32)\nSMALL_FONT = pygame.font.Font(None, 24)\nTITLE_FONT = pygame.font.Font(None, 54)\nBIG_FONT = pygame.font.Font(None, 42)\ndef load_image(path, alpha=True):\n    if os.path.exists(path):\n        img = pygame.image.load(path)\n        return img.convert_alpha() if alpha else img.convert()",
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "FONT",
+        "kind": 5,
+        "importPath": "core.config",
+        "description": "core.config",
+        "peekOfCode": "FONT = pygame.font.Font(None, 32)\nSMALL_FONT = pygame.font.Font(None, 24)\nTITLE_FONT = pygame.font.Font(None, 54)\nBIG_FONT = pygame.font.Font(None, 42)\ndef load_image(path, alpha=True):\n    if os.path.exists(path):\n        img = pygame.image.load(path)\n        return img.convert_alpha() if alpha else img.convert()\n    return None",
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "SMALL_FONT",
+        "kind": 5,
+        "importPath": "core.config",
+        "description": "core.config",
+        "peekOfCode": "SMALL_FONT = pygame.font.Font(None, 24)\nTITLE_FONT = pygame.font.Font(None, 54)\nBIG_FONT = pygame.font.Font(None, 42)\ndef load_image(path, alpha=True):\n    if os.path.exists(path):\n        img = pygame.image.load(path)\n        return img.convert_alpha() if alpha else img.convert()\n    return None",
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "TITLE_FONT",
+        "kind": 5,
+        "importPath": "core.config",
+        "description": "core.config",
+        "peekOfCode": "TITLE_FONT = pygame.font.Font(None, 54)\nBIG_FONT = pygame.font.Font(None, 42)\ndef load_image(path, alpha=True):\n    if os.path.exists(path):\n        img = pygame.image.load(path)\n        return img.convert_alpha() if alpha else img.convert()\n    return None",
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "BIG_FONT",
+        "kind": 5,
+        "importPath": "core.config",
+        "description": "core.config",
+        "peekOfCode": "BIG_FONT = pygame.font.Font(None, 42)\ndef load_image(path, alpha=True):\n    if os.path.exists(path):\n        img = pygame.image.load(path)\n        return img.convert_alpha() if alpha else img.convert()\n    return None",
+        "detail": "core.config",
+        "documentation": {}
+    },
+    {
+        "label": "Particle",
+        "kind": 6,
+        "importPath": "core.particles",
+        "description": "core.particles",
+        "peekOfCode": "class Particle:\n    def __init__(self, width, height):\n        self.width = width\n        self.height = height\n        self.reset()\n    def reset(self):\n        self.x = random.randint(0, self.width)\n        self.y = random.randint(0, self.height)\n        self.size = random.randint(1, 3)\n        self.speed = random.uniform(0.2, 1.2)",
+        "detail": "core.particles",
+        "documentation": {}
+    },
+    {
+        "label": "ParticleSystem",
+        "kind": 6,
+        "importPath": "core.particles",
+        "description": "core.particles",
+        "peekOfCode": "class ParticleSystem:\n    def __init__(self, width, height, count=80):\n        self.particles = [Particle(width, height) for _ in range(count)]\n    def update(self):\n        for p in self.particles:\n            p.update()\n    def draw(self, screen):\n        for p in self.particles:\n            p.draw(screen)",
+        "detail": "core.particles",
+        "documentation": {}
+    },
+    {
+        "label": "ensure_data_files",
+        "kind": 2,
+        "importPath": "core.storage",
+        "description": "core.storage",
+        "peekOfCode": "def ensure_data_files():\n    os.makedirs(\"data\", exist_ok=True)\n    if not os.path.exists(USERS_FILE):\n        with open(USERS_FILE, \"w\") as f:\n            json.dump({}, f, indent=4)\n    if not os.path.exists(VAULT_FILE):\n        with open(VAULT_FILE, \"w\") as f:\n            json.dump({}, f, indent=4)\ndef load_json(path):\n    ensure_data_files()",
+        "detail": "core.storage",
+        "documentation": {}
+    },
+    {
+        "label": "load_json",
+        "kind": 2,
+        "importPath": "core.storage",
+        "description": "core.storage",
+        "peekOfCode": "def load_json(path):\n    ensure_data_files()\n    with open(path, \"r\") as f:\n        return json.load(f)\ndef save_json(path, data):\n    ensure_data_files()\n    with open(path, \"w\") as f:\n        json.dump(data, f, indent=4)\ndef load_users():\n    return load_json(USERS_FILE)",
+        "detail": "core.storage",
+        "documentation": {}
+    },
+    {
+        "label": "save_json",
+        "kind": 2,
+        "importPath": "core.storage",
+        "description": "core.storage",
+        "peekOfCode": "def save_json(path, data):\n    ensure_data_files()\n    with open(path, \"w\") as f:\n        json.dump(data, f, indent=4)\ndef load_users():\n    return load_json(USERS_FILE)\ndef save_users(data):\n    save_json(USERS_FILE, data)\ndef load_vault():\n    return load_json(VAULT_FILE)",
+        "detail": "core.storage",
+        "documentation": {}
+    },
+    {
+        "label": "load_users",
+        "kind": 2,
+        "importPath": "core.storage",
+        "description": "core.storage",
+        "peekOfCode": "def load_users():\n    return load_json(USERS_FILE)\ndef save_users(data):\n    save_json(USERS_FILE, data)\ndef load_vault():\n    return load_json(VAULT_FILE)\ndef save_vault(data):\n    save_json(VAULT_FILE, data)",
+        "detail": "core.storage",
+        "documentation": {}
+    },
+    {
+        "label": "save_users",
+        "kind": 2,
+        "importPath": "core.storage",
+        "description": "core.storage",
+        "peekOfCode": "def save_users(data):\n    save_json(USERS_FILE, data)\ndef load_vault():\n    return load_json(VAULT_FILE)\ndef save_vault(data):\n    save_json(VAULT_FILE, data)",
+        "detail": "core.storage",
+        "documentation": {}
+    },
+    {
+        "label": "load_vault",
+        "kind": 2,
+        "importPath": "core.storage",
+        "description": "core.storage",
+        "peekOfCode": "def load_vault():\n    return load_json(VAULT_FILE)\ndef save_vault(data):\n    save_json(VAULT_FILE, data)",
+        "detail": "core.storage",
+        "documentation": {}
+    },
+    {
+        "label": "save_vault",
+        "kind": 2,
+        "importPath": "core.storage",
+        "description": "core.storage",
+        "peekOfCode": "def save_vault(data):\n    save_json(VAULT_FILE, data)",
+        "detail": "core.storage",
+        "documentation": {}
+    },
+    {
+        "label": "USERS_FILE",
+        "kind": 5,
+        "importPath": "core.storage",
+        "description": "core.storage",
+        "peekOfCode": "USERS_FILE = \"data/users.json\"\nVAULT_FILE = \"data/vault_data.json\"\ndef ensure_data_files():\n    os.makedirs(\"data\", exist_ok=True)\n    if not os.path.exists(USERS_FILE):\n        with open(USERS_FILE, \"w\") as f:\n            json.dump({}, f, indent=4)\n    if not os.path.exists(VAULT_FILE):\n        with open(VAULT_FILE, \"w\") as f:\n            json.dump({}, f, indent=4)",
+        "detail": "core.storage",
+        "documentation": {}
+    },
+    {
+        "label": "VAULT_FILE",
+        "kind": 5,
+        "importPath": "core.storage",
+        "description": "core.storage",
+        "peekOfCode": "VAULT_FILE = \"data/vault_data.json\"\ndef ensure_data_files():\n    os.makedirs(\"data\", exist_ok=True)\n    if not os.path.exists(USERS_FILE):\n        with open(USERS_FILE, \"w\") as f:\n            json.dump({}, f, indent=4)\n    if not os.path.exists(VAULT_FILE):\n        with open(VAULT_FILE, \"w\") as f:\n            json.dump({}, f, indent=4)\ndef load_json(path):",
+        "detail": "core.storage",
+        "documentation": {}
+    },
+    {
+        "label": "now_str",
+        "kind": 2,
+        "importPath": "core.utils",
+        "description": "core.utils",
+        "peekOfCode": "def now_str():\n    return datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")",
+        "detail": "core.utils",
+        "documentation": {}
+    },
+    {
+        "label": "ScreenManager",
+        "kind": 6,
+        "importPath": "screens.screen_manager",
+        "description": "screens.screen_manager",
+        "peekOfCode": "class ScreenManager:\n    def __init__(self, screen):\n        self.screen = screen\n        self.current_user = None\n        self.screens = {\n            LOGIN: LoginScreen(self),\n            REGISTER: RegisterScreen(self),\n            DASHBOARD: DashboardScreen(self),\n            VAULT: VaultScreen(self),\n        }",
+        "detail": "screens.screen_manager",
+        "documentation": {}
+    },
+    {
+        "label": "LOGIN",
+        "kind": 5,
+        "importPath": "screens.states",
+        "description": "screens.states",
+        "peekOfCode": "LOGIN = \"login\"\nREGISTER = \"register\"\nDASHBOARD = \"dashboard\"\nVAULT = \"vault\"",
+        "detail": "screens.states",
+        "documentation": {}
+    },
+    {
+        "label": "REGISTER",
+        "kind": 5,
+        "importPath": "screens.states",
+        "description": "screens.states",
+        "peekOfCode": "REGISTER = \"register\"\nDASHBOARD = \"dashboard\"\nVAULT = \"vault\"",
+        "detail": "screens.states",
+        "documentation": {}
+    },
+    {
+        "label": "DASHBOARD",
+        "kind": 5,
+        "importPath": "screens.states",
+        "description": "screens.states",
+        "peekOfCode": "DASHBOARD = \"dashboard\"\nVAULT = \"vault\"",
+        "detail": "screens.states",
+        "documentation": {}
+    },
+    {
+        "label": "VAULT",
+        "kind": 5,
+        "importPath": "screens.states",
+        "description": "screens.states",
+        "peekOfCode": "VAULT = \"vault\"",
+        "detail": "screens.states",
+        "documentation": {}
+    },
+    {
+        "label": "InputBox",
+        "kind": 6,
+        "importPath": "ui.components",
+        "description": "ui.components",
+        "peekOfCode": "class InputBox:\n    def __init__(self, x, y, w, h, password=False):\n        self.rect = pygame.Rect(x, y, w, h)\n        self.text = \"\"\n        self.active = False\n        self.password = password\n    def handle_event(self, event):\n        if event.type == pygame.MOUSEBUTTONDOWN:\n            self.active = self.rect.collidepoint(event.pos)\n        if event.type == pygame.KEYDOWN and self.active:",
+        "detail": "ui.components",
+        "documentation": {}
+    },
+    {
+        "label": "Button",
+        "kind": 6,
+        "importPath": "ui.components",
+        "description": "ui.components",
+        "peekOfCode": "class Button:\n    def __init__(self, x, y, w, h, text, image=None):\n        self.rect = pygame.Rect(x, y, w, h)\n        self.text = text\n        self.image = image\n    def is_hover(self, mouse_pos):\n        return self.rect.collidepoint(mouse_pos)\n    def clicked(self, event):\n        return event.type == pygame.MOUSEBUTTONDOWN and self.rect.collidepoint(event.pos)\n    def draw(self, screen, mouse_pos):",
+        "detail": "ui.components",
+        "documentation": {}
+    },
+    {
+        "label": "draw_label",
+        "kind": 2,
+        "importPath": "ui.components",
+        "description": "ui.components",
+        "peekOfCode": "def draw_label(screen, text, x, y, font, color):\n    surf = font.render(text, True, color)\n    screen.blit(surf, (x, y))",
+        "detail": "ui.components",
+        "documentation": {}
+    },
+    {
+        "label": "DashboardScreen",
+        "kind": 6,
+        "importPath": "ui.dashboard_screen",
+        "description": "ui.dashboard_screen",
+        "peekOfCode": "class DashboardScreen:\n    def __init__(self, manager):\n        self.manager = manager\n        self.bg = load_image(\"assets/bg_dashboard.png\", alpha=False)\n        self.blue_btn = load_image(\"assets/button_blue.png\")\n        self.red_btn = load_image(\"assets/button_red.png\")\n        self.particles = ParticleSystem(WIDTH, HEIGHT, 70)\n        self.vault_btn = Button(WIDTH//2 - 140, 260, 280, 60, \"Open Vault\", self.blue_btn)\n        self.logout_btn = Button(WIDTH//2 - 140, 340, 280, 60, \"Logout\", self.red_btn)\n    def handle_event(self, event):",
+        "detail": "ui.dashboard_screen",
+        "documentation": {}
+    },
+    {
+        "label": "LoginScreen",
+        "kind": 6,
+        "importPath": "ui.login_screen",
+        "description": "ui.login_screen",
+        "peekOfCode": "class LoginScreen:\n    def __init__(self, manager):\n        self.manager = manager\n        self.bg = load_image(\"assets/bg_login.png\", alpha=False)\n        self.logo = load_image(\"assets/logo.png\")\n        self.glass = load_image(\"assets/glass_card.png\")\n        self.blue_btn = load_image(\"assets/button_blue.png\")\n        self.particles = ParticleSystem(WIDTH, HEIGHT, 45)\n        self.username_box = InputBox(WIDTH//2 - 160, 235, 320, 50)\n        self.password_box = InputBox(WIDTH//2 - 160, 320, 320, 50, password=True)",
+        "detail": "ui.login_screen",
+        "documentation": {}
+    },
+    {
+        "label": "RegisterScreen",
+        "kind": 6,
+        "importPath": "ui.register_screen",
+        "description": "ui.register_screen",
+        "peekOfCode": "class RegisterScreen:\n    def __init__(self, manager):\n        self.manager = manager\n        self.bg = load_image(\"assets/bg_login.png\", alpha=False)\n        self.logo = load_image(\"assets/logo.png\")\n        self.glass = load_image(\"assets/glass_card.png\")\n        self.blue_btn = load_image(\"assets/button_blue.png\")\n        self.red_btn = load_image(\"assets/button_red.png\")\n        self.particles = ParticleSystem(WIDTH, HEIGHT, 45)\n        self.username_box = InputBox(WIDTH//2 - 160, 235, 320, 50)",
+        "detail": "ui.register_screen",
+        "documentation": {}
+    },
+    {
+        "label": "VaultScreen",
+        "kind": 6,
+        "importPath": "ui.vault_screen",
+        "description": "ui.vault_screen",
+        "peekOfCode": "class VaultScreen:\n    def __init__(self, manager):\n        self.manager = manager\n        # Assets\n        self.bg = load_image(\"assets/bg_dashboard.png\", alpha=False)\n        self.blue_btn = load_image(\"assets/button_blue.png\")\n        self.red_btn = load_image(\"assets/button_red.png\")\n        self.glass = load_image(\"assets/glass_card.png\")\n        # Particles\n        self.particles = ParticleSystem(WIDTH, HEIGHT, 50)",
+        "detail": "ui.vault_screen",
+        "documentation": {}
+    },
+    {
+        "label": "get_font",
+        "kind": 2,
+        "importPath": "generate_assets",
+        "description": "generate_assets",
+        "peekOfCode": "def get_font(size):\n    font_paths = [\n        \"C:/Windows/Fonts/arial.ttf\",\n        \"C:/Windows/Fonts/segoeui.ttf\",\n        \"C:/Windows/Fonts/verdana.ttf\"\n    ]\n    for path in font_paths:\n        if os.path.exists(path):\n            try:\n                return ImageFont.truetype(path, size)",
+        "detail": "generate_assets",
+        "documentation": {}
+    },
+    {
+        "label": "vertical_gradient",
+        "kind": 2,
+        "importPath": "generate_assets",
+        "description": "generate_assets",
+        "peekOfCode": "def vertical_gradient(width, height, top, bottom):\n    img = Image.new(\"RGB\", (width, height), top)\n    draw = ImageDraw.Draw(img)\n    for y in range(height):\n        ratio = y / height\n        r = int(top[0] * (1 - ratio) + bottom[0] * ratio)\n        g = int(top[1] * (1 - ratio) + bottom[1] * ratio)\n        b = int(top[2] * (1 - ratio) + bottom[2] * ratio)\n        draw.line((0, y, width, y), fill=(r, g, b))\n    return img",
+        "detail": "generate_assets",
+        "documentation": {}
+    },
+    {
+        "label": "add_soft_glow",
+        "kind": 2,
+        "importPath": "generate_assets",
+        "description": "generate_assets",
+        "peekOfCode": "def add_soft_glow(base, center, radius, color, alpha=80):\n    layer = Image.new(\"RGBA\", base.size, (0, 0, 0, 0))\n    draw = ImageDraw.Draw(layer)\n    x, y = center\n    for r in range(radius, 0, -10):\n        a = max(4, int(alpha * (r / radius)))\n        draw.ellipse((x-r, y-r, x+r, y+r), fill=(color[0], color[1], color[2], a))\n    return Image.alpha_composite(base, layer)\ndef add_stars(base, count=70):\n    draw = ImageDraw.Draw(base)",
+        "detail": "generate_assets",
+        "documentation": {}
+    },
+    {
+        "label": "add_stars",
+        "kind": 2,
+        "importPath": "generate_assets",
+        "description": "generate_assets",
+        "peekOfCode": "def add_stars(base, count=70):\n    draw = ImageDraw.Draw(base)\n    for _ in range(count):\n        x = random.randint(0, WIDTH - 1)\n        y = random.randint(0, HEIGHT - 1)\n        r = random.randint(1, 2)\n        a = random.randint(80, 180)\n        draw.ellipse((x-r, y-r, x+r, y+r), fill=(255, 255, 255, a))\n# -----------------------------------\n# CLEAN LOGIN BG",
+        "detail": "generate_assets",
+        "documentation": {}
+    },
+    {
+        "label": "generate_login_bg",
+        "kind": 2,
+        "importPath": "generate_assets",
+        "description": "generate_assets",
+        "peekOfCode": "def generate_login_bg():\n    base = vertical_gradient(WIDTH, HEIGHT, (5, 12, 30), (8, 35, 85)).convert(\"RGBA\")\n    add_stars(base, 80)\n    # Large soft glows only (NO noisy lines)\n    base = add_soft_glow(base, (160, 130), 140, (0, 170, 255), 70)\n    base = add_soft_glow(base, (760, 170), 110, (0, 255, 220), 35)\n    base = add_soft_glow(base, (730, 470), 180, (0, 140, 255), 45)\n    # subtle bottom glow\n    base = add_soft_glow(base, (450, 580), 220, (0, 120, 255), 20)\n    base = base.filter(ImageFilter.GaussianBlur(0.4))",
+        "detail": "generate_assets",
+        "documentation": {}
+    },
+    {
+        "label": "generate_dashboard_bg",
+        "kind": 2,
+        "importPath": "generate_assets",
+        "description": "generate_assets",
+        "peekOfCode": "def generate_dashboard_bg():\n    base = vertical_gradient(WIDTH, HEIGHT, (8, 10, 24), (12, 25, 55)).convert(\"RGBA\")\n    add_stars(base, 100)\n    base = add_soft_glow(base, (720, 120), 180, (0, 170, 255), 60)\n    base = add_soft_glow(base, (180, 430), 150, (0, 255, 200), 28)\n    # Very subtle HUD corner accents only\n    draw = ImageDraw.Draw(base)\n    # top-left\n    draw.line((25, 25, 115, 25), fill=(0, 200, 255, 100), width=3)\n    draw.line((25, 25, 25, 90), fill=(0, 200, 255, 100), width=3)",
+        "detail": "generate_assets",
+        "documentation": {}
+    },
+    {
+        "label": "generate_icon",
+        "kind": 2,
+        "importPath": "generate_assets",
+        "description": "generate_assets",
+        "peekOfCode": "def generate_icon():\n    size = 256\n    img = Image.new(\"RGBA\", (size, size), (0, 0, 0, 0))\n    draw = ImageDraw.Draw(img)\n    draw.rounded_rectangle((24, 24, 232, 232), radius=42, fill=(10, 20, 50), outline=(0, 180, 255), width=6)\n    draw.rounded_rectangle((72, 110, 184, 200), radius=18, fill=(230, 245, 255), outline=(0, 180, 255), width=3)\n    draw.arc((85, 50, 171, 140), start=180, end=360, fill=(230, 245, 255), width=12)\n    draw.ellipse((120, 140, 136, 156), fill=(0, 90, 180))\n    draw.rectangle((126, 154, 130, 175), fill=(0, 90, 180))\n    img.save(os.path.join(ASSETS_DIR, \"icon.png\"))",
+        "detail": "generate_assets",
+        "documentation": {}
+    },
+    {
+        "label": "generate_logo",
+        "kind": 2,
+        "importPath": "generate_assets",
+        "description": "generate_assets",
+        "peekOfCode": "def generate_logo():\n    w, h = 520, 120\n    img = Image.new(\"RGBA\", (w, h), (0, 0, 0, 0))\n    draw = ImageDraw.Draw(img)\n    font = get_font(52)\n    text = \"SecureVault\"\n    bbox = draw.textbbox((0, 0), text, font=font)\n    tw = bbox[2] - bbox[0]\n    th = bbox[3] - bbox[1]\n    x = (w - tw) // 2",
+        "detail": "generate_assets",
+        "documentation": {}
+    },
+    {
+        "label": "generate_button",
+        "kind": 2,
+        "importPath": "generate_assets",
+        "description": "generate_assets",
+        "peekOfCode": "def generate_button(path, main=(0, 120, 255)):\n    w, h = 240, 70\n    img = Image.new(\"RGBA\", (w, h), (0, 0, 0, 0))\n    shadow = Image.new(\"RGBA\", (w, h), (0, 0, 0, 0))\n    sd = ImageDraw.Draw(shadow)\n    sd.rounded_rectangle((10, 12, w-10, h-8), radius=18, fill=(0, 0, 0, 90))\n    shadow = shadow.filter(ImageFilter.GaussianBlur(8))\n    btn = Image.new(\"RGBA\", (w, h), (0, 0, 0, 0))\n    bd = ImageDraw.Draw(btn)\n    bd.rounded_rectangle((4, 4, w-14, h-14), radius=16, fill=main, outline=(255, 255, 255), width=2)",
+        "detail": "generate_assets",
+        "documentation": {}
+    },
+    {
+        "label": "generate_glass_card",
+        "kind": 2,
+        "importPath": "generate_assets",
+        "description": "generate_assets",
+        "peekOfCode": "def generate_glass_card():\n    w, h = 540, 420\n    img = Image.new(\"RGBA\", (w, h), (0, 0, 0, 0))\n    shadow = Image.new(\"RGBA\", (w, h), (0, 0, 0, 0))\n    sd = ImageDraw.Draw(shadow)\n    sd.rounded_rectangle((20, 20, w-10, h-10), radius=28, fill=(0, 0, 0, 75))\n    shadow = shadow.filter(ImageFilter.GaussianBlur(14))\n    glass = Image.new(\"RGBA\", (w, h), (0, 0, 0, 0))\n    gd = ImageDraw.Draw(glass)\n    gd.rounded_rectangle((0, 0, w-30, h-30), radius=24, fill=(10, 25, 45, 165), outline=(0, 200, 255, 110), width=2)",
+        "detail": "generate_assets",
+        "documentation": {}
+    },
+    {
+        "label": "ASSETS_DIR",
+        "kind": 5,
+        "importPath": "generate_assets",
+        "description": "generate_assets",
+        "peekOfCode": "ASSETS_DIR = \"assets\"\nos.makedirs(ASSETS_DIR, exist_ok=True)\nWIDTH, HEIGHT = 900, 600\ndef get_font(size):\n    font_paths = [\n        \"C:/Windows/Fonts/arial.ttf\",\n        \"C:/Windows/Fonts/segoeui.ttf\",\n        \"C:/Windows/Fonts/verdana.ttf\"\n    ]\n    for path in font_paths:",
+        "detail": "generate_assets",
+        "documentation": {}
+    },
+    {
+        "label": "main",
+        "kind": 2,
+        "importPath": "main",
+        "description": "main",
+        "peekOfCode": "def main():\n    pygame.init()\n    screen = pygame.display.set_mode((WIDTH, HEIGHT))\n    pygame.display.set_caption(TITLE)\n    icon = load_image(\"assets/icon.png\")\n    if icon:\n        pygame.display.set_icon(icon)\n    clock = pygame.time.Clock()\n    manager = ScreenManager(screen)\n    running = True",
+        "detail": "main",
+        "documentation": {}
+    }
+]

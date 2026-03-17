@@ -1,0 +1,12 @@
+{
+    "shiv": {
+        "password": "1234",
+        "locked": false,
+        "attempts_left": 3
+    },
+    "saurav": {
+        "password": "2001",
+        "locked": false,
+        "attempts_left": 3
+    }
+}
