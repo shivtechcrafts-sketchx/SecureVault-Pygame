@@ -32,17 +32,6 @@
 
 ---
 
-## 🎥 Demo Preview
-
-<p align="center">
-  <!-- Replace this with your own screenshot or GIF -->
-  <img src="assets/preview.gif" alt="SecureVault Demo" width="800"/>
-</p>
-
-> ⚠️ If you don't have a GIF yet, replace the above line with a screenshot like:
-> `assets/screenshot.png`
-
----
 
 # ✨ Features
 
